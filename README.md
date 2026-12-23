@@ -38,8 +38,8 @@ The skill needs no MCP server and no account with us.
 In a Claude Code session, run:
 
 ```
-/plugin marketplace add envisioning/coding-for-non-coders-skill
-/plugin install envisioning-coding-for-non-coders@envisioning-cfnc
+/plugin marketplace add envisioning/skills
+/plugin install envisioning-coding-for-non-coders@envisioning
 ```
 
 Then say what you want to build, and Claude uses the skill. You can also call it directly with `/envisioning-coding-for-non-coders:coding-for-non-coders`.
